@@ -1,0 +1,166 @@
+PROGRAMME
+
+Day 1 — Saturday
+
+- Depart from Light City at 8:00 AM using the Deep Blue regular spaceship.
+- Journey time: 6 hours.
+- Arrive at Santraginus V at 2:00 PM.
+- Check in at Seaside Guesthouse.
+- Stay in a family room for 4 people.
+- Breakfast is included in the accommodation.
+- No paid activities are planned for this day.
+
+Day 2 — Sunday
+
+- Visit the Towel Museum.
+- Adult ticket: €10 per person.
+- Children under 12: Free.
+- The museum is open every day.
+- No boat trip is planned because it is not available on Sundays.
+
+Day 3 — Monday
+
+- Take the boat trip to meet the singing fish.
+- Adult ticket: €15 per person.
+- Child ticket: €8 per person.
+- The boat trip is available every day except Sunday.
+- Enjoy the rest of the day with the family.
+
+Day 4 — Tuesday
+
+- Visit Pink Sand Beach.
+- Entry is free for adults and children.
+- Visit the beach between 10:00 AM and 6:00 PM when lifeguards are available.
+- Enjoy the beach and family time.
+- Fishing is forbidden because Santraginus fish are protected species.
+
+Day 5 — Wednesday
+
+- Have breakfast at Seaside Guesthouse.
+- Check out of the accommodation.
+- Depart from Santraginus V at 4:00 PM.
+- Return to Light City using Deep Blue.
+
+BUDGET
+
+| Item | Calculation | Amount (€) |
+| ------------- | ----------- | ---------- |
+| Transport | (2 adults × €180) + (2 children × €90) | 540 |
+| Accommodation | 4 nights × €120 | 480 |
+| Meals | 5 days × [(2 adults × €25) + (2 children × €15)] | 400 |
+| Activities | Towel Museum (€20) + Boat Trip (€46) + Pink Sand Beach (€0) | 66 |
+| Total | €540 + €480 + €400 + €66 | 1,486 |
+
+DETAILED CALCULATIONS
+
+1. TRANSPORT
+
+Deep Blue:
+- 2 adults × €180 = €360.
+- 2 children × €90 = €180.
+- Total return transport = €540.
+
+Marlin:
+- 2 adults × €320 = €640.
+- 2 children × €160 = €320.
+- Total return transport = €960.
+
+Deep Blue is cheaper by €420, so it is selected.
+
+2. ACCOMMODATION
+
+Seaside Guesthouse:
+- €120 per night.
+- 4 nights × €120 = €480.
+- Breakfast is included.
+
+Big Fish Hotel is not suitable because children must be over 12.
+Wave Campsite is closed for works.
+
+3. MEALS
+
+Daily meals:
+- 2 adults × €25 = €50.
+- 2 children × €15 = €30.
+- Daily total = €80.
+
+For 5 days:
+- €80 × 5 = €400.
+
+Arrival and departure days are included as full meal days.
+
+Breakfast is included in Seaside Guesthouse, so no additional breakfast cost is added.
+
+4. ACTIVITIES
+
+Towel Museum:
+- 2 adults × €10 = €20.
+- 2 children × €0 = €0.
+- Total = €20.
+
+Boat trip:
+- 2 adults × €15 = €30.
+- 2 children × €8 = €16.
+- Total = €46.
+
+Pink Sand Beach:
+- 2 adults × €0 = €0.
+- 2 children × €0 = €0.
+- Total = €0.
+
+Total activities = €20 + €46 + €0 = €66.
+
+The Giant Shrimps Water Park is not included because adding its €64 family cost would increase the total to €1,550, exceeding the budget.
+
+Discovery Dive is excluded because both children are younger than 10.
+
+BUDGET VERIFICATION
+
+Transport: €540
+Accommodation: €480
+Meals: €400
+Activities: €66
+
+Final calculation:
+
+€540 + €480 + €400 + €66 = €1,486
+
+Maximum budget = €1,500
+
+Remaining budget = €1,500 - €1,486 = €14.
+
+CHECKS
+
+- [x] Family includes 2 adults and 2 children.
+- [x] Both children (9 and 6) are under 12.
+- [x] Child return ticket price of €90 is used for each child.
+- [x] Seaside Guesthouse accepts families.
+- [x] Big Fish Hotel is not selected because of its age restriction.
+- [x] Wave Campsite is not selected because it is closed.
+- [x] Accommodation is calculated for exactly 4 nights.
+- [x] Breakfast is included in the accommodation.
+- [x] Breakfast is not counted twice.
+- [x] Meals include all 5 days.
+- [x] Arrival and departure days count as full meal days.
+- [x] Boat trip is scheduled on Monday, not Sunday.
+- [x] Water park is not scheduled on Tuesday and is excluded from the budget.
+- [x] Discovery Dive is excluded because both children are younger than 10.
+- [x] Towel Museum is included.
+- [x] Pink Sand Beach is included.
+- [x] Beach visit respects lifeguard hours (10:00 AM–6:00 PM).
+- [x] Deep Blue departs at 8:00 AM on Saturday and arrives at 2:00 PM.
+- [x] Return departure is Wednesday at 4:00 PM.
+- [x] Fishing is forbidden.
+- [x] All transport, accommodation, meal and activity expenses are included.
+- [x] All calculations have been checked.
+- [x] Final budget is €1,486.
+- [x] The total does not exceed €1,500.
+
+INFORMATION NOT SPECIFIED IN THE CATALOGUE
+
+- Hotel check-in and check-out times are not provided.
+- Exact opening hours of the Towel Museum are not provided.
+- Exact departure time and duration of the boat trip are not provided.
+- Exact opening hours of the water park are not provided.
+- Advance booking requirements are not mentioned.
+- The exact date of the campsite reopening is not provided.
